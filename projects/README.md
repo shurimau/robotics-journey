@@ -1,1 +1,1 @@
-Code project của từng giai đoạn.
+Code for each phase.
